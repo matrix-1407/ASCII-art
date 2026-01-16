@@ -49,4 +49,4 @@ The program uses OpenCV to read video frames, converts them to grayscale, and ma
 
 ## License
 
-See LICENSE file for details.
+MIT
